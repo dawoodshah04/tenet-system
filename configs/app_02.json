@@ -1,0 +1,28 @@
+{
+  "appId": "quran_app_02",
+  "appName": "Al-Quran — Edition 02",
+  "appDescription": "Holy Quran with Urdu Translation and Tafseer",
+  "version": "1.0.0",
+  "appNum": 2,
+  "port": 3002,
+  "baseUrl": "/app2",
+  "outputDir": "app2",
+  "theme": {
+    "primaryColor": "#1a495b",
+    "secondaryColor": "#dd693c",
+    "accentColor": "#476beb",
+    "fontFamily": "Amiri",
+    "borderRadius": 14
+  },
+  "branding": {
+    "logoText": "📖 Al-Quran",
+    "tagline": "Read, Reflect, Remember"
+  },
+  "features": {
+    "authentication": false,
+    "darkMode": true,
+    "offlineMode": true,
+    "pushNotifications": false,
+    "analytics": false
+  }
+}

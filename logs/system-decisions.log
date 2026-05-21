@@ -1,0 +1,7 @@
+{"ts":"2026-05-20T20:33:39.827Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 1.2GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-20T20:33:39.828Z","level":"DECISION","src":"SYSTEM","event":"WORKLOAD_DECISION","message":"→ Generating 2 apps with 2 parallel workers [MINIMAL_CAPACITY]","data":{}}
+{"ts":"2026-05-21T04:14:58.708Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 0.4GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-21T04:14:58.710Z","level":"DECISION","src":"SYSTEM","event":"WORKLOAD_DECISION","message":"→ Generating 2 apps with 2 parallel workers [MINIMAL_CAPACITY]","data":{}}
+{"ts":"2026-05-21T04:19:54.246Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 0.6GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-21T04:42:47.736Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 2.3GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-21T04:42:47.737Z","level":"DECISION","src":"SYSTEM","event":"WORKLOAD_DECISION","message":"→ Generating 5 apps with 2 parallel workers [LOW_CAPACITY]","data":{}}

@@ -1,0 +1,4 @@
+{
+  "name": "{{APP_ID}}",
+  "displayName": "{{APP_NAME}}"
+}

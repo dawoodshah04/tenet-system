@@ -1,0 +1,228 @@
+{"ts":"2026-05-20T20:33:39.268Z","level":"INFO","src":"SYSTEM","event":"STARTUP","message":"Reading base config: quran_app.json","data":{}}
+{"ts":"2026-05-20T20:33:39.781Z","level":"INFO","src":"SYSTEM","event":"CONFIG_LOADED","message":"App: \"Al-Quran\" | Ayahs: 6348","data":{}}
+{"ts":"2026-05-20T20:33:39.781Z","level":"INFO","src":"SYSTEM","event":"RESOURCE_ANALYSIS","message":"Probing CPU, RAM, GPU...","data":{}}
+{"ts":"2026-05-20T20:33:39.827Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 1.2GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-20T20:33:39.828Z","level":"DECISION","src":"SYSTEM","event":"WORKLOAD_DECISION","message":"→ Generating 2 apps with 2 parallel workers [MINIMAL_CAPACITY]","data":{}}
+{"ts":"2026-05-20T20:33:39.828Z","level":"INFO","src":"SYSTEM","event":"CONFIG_GEN","message":"Generating 2 tenant configs...","data":{}}
+{"ts":"2026-05-20T20:33:39.831Z","level":"INFO","src":"SYSTEM","event":"CONFIG_GEN_DONE","message":"2 configs written to configs/","data":{}}
+{"ts":"2026-05-20T20:33:39.832Z","level":"INFO","src":"SYSTEM","event":"MASTER_START","message":"Starting master with 2 workers...","data":{}}
+{"ts":"2026-05-20T20:33:39.833Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → quran_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-20T20:33:39.833Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_02 → quran_app_02 (port 3002)","data":{}}
+{"ts":"2026-05-20T20:33:39.833Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 2 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-20T20:33:39.846Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-20T20:33:39.853Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-20T20:33:39.853Z","level":"INFO","src":"SYSTEM","event":"DEPLOYER_START","message":"Starting deployment server on :3000...","data":{}}
+{"ts":"2026-05-20T20:33:39.860Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"\n🌐 Dashboard: http://localhost:3000/","data":{}}
+{"ts":"2026-05-20T20:33:39.860Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App1 (after build): http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-20T20:33:39.861Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App2 (after build): http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-20T20:33:39.993Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-20T20:33:39.994Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-20T20:33:39.996Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-20T20:33:39.996Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_02 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-20T20:33:40.000Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.001Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.073Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.074Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.077Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.079Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.090Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.092Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.093Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.094Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.840Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.841Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.842Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.842Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.846Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.847Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.853Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.854Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.855Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-20T20:33:40.860Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 859ms","data":{}}
+{"ts":"2026-05-20T20:33:40.860Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 0.9s → output/app1","data":{}}
+{"ts":"2026-05-20T20:33:40.860Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.861Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.072Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_01 → output/app1","data":{}}
+{"ts":"2026-05-20T20:33:40.858Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-20T20:33:40.861Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-20T20:33:40.863Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_02 completed in 863ms","data":{}}
+{"ts":"2026-05-20T20:33:40.073Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_02 → output/app2","data":{}}
+{"ts":"2026-05-20T20:33:40.862Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_02 scaffolded in output/app2","data":{}}
+{"ts":"2026-05-20T20:33:40.863Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_02 done in 0.9s → output/app2","data":{}}
+{"ts":"2026-05-20T20:33:40.863Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 2 jobs completed!","data":{}}
+{"ts":"2026-05-20T20:33:40.863Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-20T20:33:40.864Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building quran_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-20T20:35:40.950Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for quran_app_01: Command failed: npm install --legacy-peer-deps\nnpm warn deprecated inflight@1.0.6: This module is no","data":{}}
+{"ts":"2026-05-21T04:14:55.970Z","level":"INFO","src":"SYSTEM","event":"STARTUP","message":"Reading base config: quran_app.json","data":{}}
+{"ts":"2026-05-21T04:14:58.010Z","level":"INFO","src":"SYSTEM","event":"CONFIG_LOADED","message":"App: \"Al-Quran\" | Ayahs: 6348","data":{}}
+{"ts":"2026-05-21T04:14:58.088Z","level":"INFO","src":"SYSTEM","event":"RESOURCE_ANALYSIS","message":"Probing CPU, RAM, GPU...","data":{}}
+{"ts":"2026-05-21T04:14:58.708Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 0.4GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-21T04:14:58.710Z","level":"DECISION","src":"SYSTEM","event":"WORKLOAD_DECISION","message":"→ Generating 2 apps with 2 parallel workers [MINIMAL_CAPACITY]","data":{}}
+{"ts":"2026-05-21T04:14:58.713Z","level":"INFO","src":"SYSTEM","event":"CONFIG_GEN","message":"Generating 2 tenant configs...","data":{}}
+{"ts":"2026-05-21T04:14:58.725Z","level":"INFO","src":"SYSTEM","event":"CONFIG_GEN_DONE","message":"2 configs written to configs/","data":{}}
+{"ts":"2026-05-21T04:14:58.761Z","level":"INFO","src":"SYSTEM","event":"MASTER_START","message":"Starting master with 2 workers...","data":{}}
+{"ts":"2026-05-21T04:14:58.774Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → quran_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-21T04:14:58.884Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_02 → quran_app_02 (port 3002)","data":{}}
+{"ts":"2026-05-21T04:14:58.940Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 2 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-21T04:14:58.999Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-21T04:14:59.007Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-21T04:14:59.009Z","level":"INFO","src":"SYSTEM","event":"DEPLOYER_START","message":"Starting deployment server on :3000...","data":{}}
+{"ts":"2026-05-21T04:14:59.037Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"\n🌐 Dashboard: http://localhost:3000/","data":{}}
+{"ts":"2026-05-21T04:14:59.059Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App1 (after build): http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T04:14:59.063Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App2 (after build): http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-21T04:14:59.490Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-21T04:14:59.491Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:14:59.524Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-21T04:14:59.527Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_02 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:14:59.575Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:14:59.593Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:00.257Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:00.265Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:00.285Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:00.292Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:00.348Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:00.349Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:00.400Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:00.401Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:02.398Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:00.225Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_02 → output/app2","data":{}}
+{"ts":"2026-05-21T04:15:02.478Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_02 scaffolded in output/app2","data":{}}
+{"ts":"2026-05-21T04:15:02.709Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:02.806Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:02.839Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:02.974Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:03.084Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:03.121Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:03.193Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:03.208Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:03.241Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:03.317Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:15:03.381Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:15:03.459Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_02 completed in 2904ms","data":{}}
+{"ts":"2026-05-21T04:15:03.528Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_02 done in 2.9s → output/app2","data":{}}
+{"ts":"2026-05-21T04:15:00.253Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_01 → output/app1","data":{}}
+{"ts":"2026-05-21T04:15:03.626Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-21T04:15:03.648Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 4074ms","data":{}}
+{"ts":"2026-05-21T04:15:03.655Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 4.1s → output/app1","data":{}}
+{"ts":"2026-05-21T04:15:03.655Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 2 jobs completed!","data":{}}
+{"ts":"2026-05-21T04:15:03.676Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-21T04:15:03.720Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building quran_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T04:16:47.029Z","level":"ERROR","src":"DEPLOYER","event":"BUILD_FAIL","message":"Webpack failed for quran_app_01: Command failed: npx webpack --config webpack.config.js\n[webpack-cli] \u001b[31mError: Cannot find module 'caniuse-lite/dist/unpacker/agents'\nRequire stack:\n- E:\\Semester 6\\Parallel and Distributed Computin","data":{}}
+{"ts":"2026-05-21T04:16:47.032Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building quran_app_02 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T04:18:47.070Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for quran_app_02: Command failed: npm install --legacy-peer-deps\nnpm warn deprecated inflight@1.0.6: This module is no","data":{}}
+{"ts":"2026-05-21T04:19:53.010Z","level":"INFO","src":"SYSTEM","event":"STARTUP","message":"Reading base config: quran_app.json","data":{}}
+{"ts":"2026-05-21T04:19:54.114Z","level":"INFO","src":"SYSTEM","event":"CONFIG_LOADED","message":"App: \"Al-Quran\" | Ayahs: 6348","data":{}}
+{"ts":"2026-05-21T04:19:54.118Z","level":"INFO","src":"SYSTEM","event":"RESOURCE_ANALYSIS","message":"Probing CPU, RAM, GPU...","data":{}}
+{"ts":"2026-05-21T04:19:54.246Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 0.6GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-21T04:20:08.713Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"quran_app_02 built in 201.7s","data":{}}
+{"ts":"2026-05-21T04:20:08.716Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"quran_app_02 → http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-21T04:42:47.202Z","level":"INFO","src":"SYSTEM","event":"STARTUP","message":"Reading base config: quran_app.json","data":{}}
+{"ts":"2026-05-21T04:42:47.658Z","level":"INFO","src":"SYSTEM","event":"CONFIG_LOADED","message":"App: \"Al-Quran\" | Ayahs: 6348","data":{}}
+{"ts":"2026-05-21T04:42:47.659Z","level":"INFO","src":"SYSTEM","event":"RESOURCE_ANALYSIS","message":"Probing CPU, RAM, GPU...","data":{}}
+{"ts":"2026-05-21T04:42:47.736Z","level":"DECISION","src":"SYSTEM","event":"CAPACITY_RESULT","message":"CPU: 4 cores | Free RAM: 2.3GB / 7.4GB | GPU: NO","data":{}}
+{"ts":"2026-05-21T04:42:47.737Z","level":"DECISION","src":"SYSTEM","event":"WORKLOAD_DECISION","message":"→ Generating 5 apps with 2 parallel workers [LOW_CAPACITY]","data":{}}
+{"ts":"2026-05-21T04:42:47.738Z","level":"INFO","src":"SYSTEM","event":"CONFIG_GEN","message":"Generating 5 tenant configs...","data":{}}
+{"ts":"2026-05-21T04:42:47.742Z","level":"INFO","src":"SYSTEM","event":"CONFIG_GEN_DONE","message":"5 configs written to configs/","data":{}}
+{"ts":"2026-05-21T04:42:47.744Z","level":"INFO","src":"SYSTEM","event":"MASTER_START","message":"Starting master with 2 workers...","data":{}}
+{"ts":"2026-05-21T04:42:47.748Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → quran_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-21T04:42:47.749Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_02 → quran_app_02 (port 3002)","data":{}}
+{"ts":"2026-05-21T04:42:47.750Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_03 → quran_app_03 (port 3003)","data":{}}
+{"ts":"2026-05-21T04:42:47.751Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_04 → quran_app_04 (port 3004)","data":{}}
+{"ts":"2026-05-21T04:42:47.751Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_05 → quran_app_05 (port 3005)","data":{}}
+{"ts":"2026-05-21T04:42:47.751Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 5 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-21T04:42:47.766Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-21T04:42:47.776Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-21T04:42:47.777Z","level":"INFO","src":"SYSTEM","event":"DEPLOYER_START","message":"Starting deployment server on :3000...","data":{}}
+{"ts":"2026-05-21T04:42:47.789Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"\n🌐 Dashboard: http://localhost:3000/","data":{}}
+{"ts":"2026-05-21T04:42:47.790Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App1 (after build): http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T04:42:47.792Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App2 (after build): http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-21T04:42:47.992Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-21T04:42:47.994Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:42:48.017Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:48.040Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-21T04:42:48.041Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_02 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:42:48.051Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:48.106Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_01 → output/app1","data":{}}
+{"ts":"2026-05-21T04:42:48.104Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:48.107Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:48.169Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:48.172Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:48.174Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:48.184Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:48.221Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:48.225Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:48.977Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.001Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.008Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.022Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.026Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.038Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-21T04:42:49.044Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:48.170Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_02 → output/app2","data":{}}
+{"ts":"2026-05-21T04:42:49.060Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_02 scaffolded in output/app2","data":{}}
+{"ts":"2026-05-21T04:42:49.053Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.061Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 1035ms","data":{}}
+{"ts":"2026-05-21T04:42:49.067Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 1.0s → output/app1","data":{}}
+{"ts":"2026-05-21T04:42:49.068Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_03 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:42:49.079Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_03 → output/app3","data":{}}
+{"ts":"2026-05-21T04:42:49.075Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.082Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.102Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.106Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.109Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.117Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.120Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.124Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.127Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_02] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.153Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.160Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_02 completed in 1013ms","data":{}}
+{"ts":"2026-05-21T04:42:49.161Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_02 done in 1.0s → output/app2","data":{}}
+{"ts":"2026-05-21T04:42:49.166Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_04 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:42:49.177Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_04 → output/app4","data":{}}
+{"ts":"2026-05-21T04:42:49.175Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.184Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.206Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.216Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.224Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.585Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.588Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.590Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.603Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.609Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_03 scaffolded in output/app3","data":{}}
+{"ts":"2026-05-21T04:42:49.608Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.618Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.625Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.631Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_04 scaffolded in output/app4","data":{}}
+{"ts":"2026-05-21T04:42:49.643Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating quran_app_05 → output/app5","data":{}}
+{"ts":"2026-05-21T04:42:49.633Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_03 completed in 536ms","data":{}}
+{"ts":"2026-05-21T04:42:49.634Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_03 done in 0.5s → output/app3","data":{}}
+{"ts":"2026-05-21T04:42:49.635Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_05 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T04:42:49.644Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.654Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.660Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.669Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.674Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.682Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.684Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.687Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.691Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-21T04:42:49.706Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.710Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_04 completed in 460ms","data":{}}
+{"ts":"2026-05-21T04:42:49.716Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_04 done in 0.5s → output/app4","data":{}}
+{"ts":"2026-05-21T04:42:49.958Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.974Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.979Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ quran_app_05 scaffolded in output/app5","data":{}}
+{"ts":"2026-05-21T04:42:49.977Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.983Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.986Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.988Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T04:42:49.991Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_05 completed in 340ms","data":{}}
+{"ts":"2026-05-21T04:42:49.991Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_05 done in 0.3s → output/app5","data":{}}
+{"ts":"2026-05-21T04:42:49.992Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 5 jobs completed!","data":{}}
+{"ts":"2026-05-21T04:42:49.993Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-21T04:42:49.994Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building quran_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T04:42:54.624Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for quran_app_01: Command failed: npm install --legacy-peer-deps\nnpm error Invalid Version: \nnpm error A complete log ","data":{}}
+{"ts":"2026-05-21T04:43:06.180Z","level":"ERROR","src":"DEPLOYER","event":"BUILD_FAIL","message":"Webpack failed for quran_app_01: Command failed: npx webpack --config webpack.config.js\n[webpack-cli] \u001b[31mError: Cannot find module 'caniuse-lite/dist/unpacker/agents'\nRequire stack:\n- E:\\Semester 6\\Parallel and Distributed Computin","data":{}}
+{"ts":"2026-05-21T04:43:06.183Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building quran_app_02 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T04:44:32.133Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"quran_app_02 built in 85.9s","data":{}}
+{"ts":"2026-05-21T04:44:32.137Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"quran_app_02 → http://localhost:3000/app2","data":{}}

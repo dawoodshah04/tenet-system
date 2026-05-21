@@ -1,0 +1,15 @@
+{
+  "name": "adagds",
+  "version": "1.0.0",
+  "description": "Adaptive Distributed Application Generation & Deployment System",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js"
+  },
+  "dependencies": {
+    "chalk": "4.1.2",
+    "express": "^4.18.2",
+    "open": "8.4.2"
+  }
+}
