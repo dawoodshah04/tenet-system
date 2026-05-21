@@ -1,58 +1,21 @@
-// Auto-generated theme for Al-Quran — Edition 04
 export const COLORS = {
-  primary:        '#5b1a2f',
-  secondary:      '#3cddaa',
-  accent:         '#eb6547',
-
-  // Backgrounds
-  background:     '#0D1B0D',
-  surface:        '#111F11',
-  surfaceElevated:'#172317',
-  card:           '#1A2E1A',
-
-  // Text
-  textPrimary:    '#F5F5F0',
-  textSecondary:  '#A8B8A8',
-  textMuted:      '#6B7C6B',
-  textArabic:     '#FAFAF5',
-  textUrdu:       '#E8E8E0',
-
-  // UI
-  border:         '#2A3D2A',
-  divider:        '#1E2E1E',
-  overlay:        'rgba(0,0,0,0.7)',
-  shadow:         'rgba(0,0,0,0.4)',
-
-  // Status
-  success:        '#4CAF50',
-  warning:        '#FF9800',
-  error:          '#F44336',
-
-  // Misc
-  white:          '#FFFFFF',
-  black:          '#000000',
-  transparent:    'transparent',
+  primary: '#c2714f',
+  accent: '#f2b07a',
+  background: '#14100d',
+  card: '#1b1511',
+  heading: '#f7d7c2',
+  text: '#f6eee8',
+  textMuted: '#b7a59a',
+  border: 'rgba(255,255,255,0.08)',
+  white: '#FFFFFF',
+  black: '#000000',
 };
 
 export const FONTS = {
-  arabic: 'Amiri, serif',
-  urdu:   'Noto Nastaliq Urdu, serif',
-  ui:     'Inter, system-ui, sans-serif',
+  ui: 'Inter, system-ui, sans-serif',
+  display: 'Playfair Display, serif',
 };
 
-export const RADIUS = {
-  sm:  Math.round(14 * 0.5),
-  md:  14,
-  lg:  Math.round(14 * 1.5),
-  xl:  Math.round(14 * 2),
-  full: 999,
-};
+export const RADIUS = { sm: 6, md: 12, lg: 18, full: 999 };
 
-export const SPACING = {
-  xs:  4,
-  sm:  8,
-  md:  16,
-  lg:  24,
-  xl:  32,
-  xxl: 48,
-};
+export const SPACING = { xs: 4, sm: 8, md: 16, lg: 24, xl: 32, xxl: 40 };

@@ -1,22 +1,22 @@
 {
-  "appId": "quran_app_03",
-  "appName": "Al-Quran — Edition 03",
-  "appDescription": "Holy Quran with Urdu Translation and Tafseer",
+  "appId": "cargo_app_03",
+  "appName": "CargoPulse",
+  "appDescription": "Real-time logistics board for shipments, routes, and delivery status.",
   "version": "1.0.0",
   "appNum": 3,
   "port": 3003,
   "baseUrl": "/app3",
   "outputDir": "app3",
   "theme": {
-    "primaryColor": "#3a1a5b",
-    "secondaryColor": "#8fdd3c",
-    "accentColor": "#e847eb",
-    "fontFamily": "Amiri",
-    "borderRadius": 14
+    "primaryColor": "#f59e0b",
+    "secondaryColor": "#7c2d12",
+    "accentColor": "#f97316",
+    "fontFamily": "Inter",
+    "borderRadius": 12
   },
   "branding": {
-    "logoText": "📖 Al-Quran",
-    "tagline": "Read, Reflect, Remember"
+    "logoText": "CargoPulse",
+    "tagline": "Track every mile"
   },
   "features": {
     "authentication": false,
@@ -24,5 +24,55 @@
     "offlineMode": true,
     "pushNotifications": false,
     "analytics": false
+  },
+  "themeKind": "cargo",
+  "themeTokens": {
+    "THEME_PRIMARY": "#f59e0b",
+    "THEME_ACCENT": "#f97316",
+    "THEME_BG": "#0f0c08",
+    "THEME_CARD": "#17120b",
+    "THEME_HEADING": "#fde68a",
+    "THEME_ICON_SET": "cargo"
+  },
+  "themeMeta": {
+    "name": "CargoPulse",
+    "tagline": "Track every mile",
+    "iconSet": "cargo"
+  },
+  "themeData": {
+    "shipments": [
+      {
+        "id": "C-701",
+        "origin": "Karachi",
+        "destination": "Lahore",
+        "status": "In Transit",
+        "eta": "5h",
+        "progress": 62
+      },
+      {
+        "id": "C-728",
+        "origin": "Multan",
+        "destination": "Islamabad",
+        "status": "At Hub",
+        "eta": "1d",
+        "progress": 35
+      },
+      {
+        "id": "C-741",
+        "origin": "Peshawar",
+        "destination": "Quetta",
+        "status": "Delayed",
+        "eta": "2d",
+        "progress": 18
+      },
+      {
+        "id": "C-780",
+        "origin": "Faisalabad",
+        "destination": "Rawalpindi",
+        "status": "Delivered",
+        "eta": "0h",
+        "progress": 100
+      }
+    ]
   }
 }

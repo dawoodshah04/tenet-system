@@ -1,94 +1,153 @@
 'use strict';
 const fs   = require('fs');
 const path = require('path');
+const { pickRandom, THEME_VARIANTS } = require('./themeRegistry');
 
-// ── HSL helpers ───────────────────────────────────────────────────────────────
-function hslToHex(h, s, l) {
-  s /= 100; l /= 100;
-  const a = s * Math.min(l, 1 - l);
-  const f = n => {
-    const k = (n + h / 30) % 12;
-    const c = l - a * Math.max(-1, Math.min(k - 3, Math.min(9 - k, 1)));
-    return Math.round(255 * c).toString(16).padStart(2, '0');
+const CONFIGS_DIR = path.join(__dirname, '..', 'configs');
+
+/**
+ * App-slot → theme category mapping.
+ * Slot 2 is always Quran (locked).
+ * All other slots pull a RANDOM variant from their category each generation.
+ */
+const THEME_MAP = {
+  1: 'shopping',
+  2: 'quran',
+  3: 'cargo',
+  4: 'recipe',
+  5: 'habit',
+};
+
+/* ── Quran config (locked, no random) ─────────────────────────────────── */
+function buildQuranConfig(baseConfig, appNum) {
+  const idx = String(appNum).padStart(2, '0');
+  return {
+    appId:          `quran_app_${idx}`,
+    appName:        `Al-Quran — Edition ${idx}`,
+    appDescription: baseConfig.appDescription,
+    version:        baseConfig.version,
+    appNum,
+    port:           3000 + appNum,
+    baseUrl:        `/app${appNum}`,
+    outputDir:      `app${appNum}`,
+    theme: {
+      primaryColor:   baseConfig.theme.primaryColor,
+      secondaryColor: baseConfig.theme.secondaryColor,
+      accentColor:    baseConfig.theme.accentColor || baseConfig.theme.secondaryColor,
+      fontFamily:     baseConfig.theme.fontFamily,
+      borderRadius:   baseConfig.theme.borderRadius,
+    },
+    branding: {
+      logoText: baseConfig.branding.logoText,
+      tagline:  baseConfig.branding.tagline,
+    },
+    features: { ...baseConfig.features },
+    themeKind: 'quran',
+    themeTokens: {
+      THEME_PRIMARY:  baseConfig.theme.primaryColor,
+      THEME_ACCENT:   baseConfig.theme.secondaryColor,
+      THEME_BG:       '#0D1B0D',
+      THEME_CARD:     '#1A2E1A',
+      THEME_HEADING:  '#F5F5F0',
+      THEME_ICON_SET: 'quran',
+    },
+    themeMeta: {
+      name:    'Quran',
+      tagline: baseConfig.branding.tagline,
+      iconSet: 'quran',
+      variant: 'classic',
+    },
   };
-  return `#${f(0)}${f(8)}${f(4)}`;
 }
 
-function rotateHue(hex, degrees) {
-  // Parse hex to rough HSL (simplified)
-  const r = parseInt(hex.slice(1,3),16)/255;
-  const g = parseInt(hex.slice(3,5),16)/255;
-  const b = parseInt(hex.slice(5,7),16)/255;
-  const max=Math.max(r,g,b), min=Math.min(r,g,b);
-  const l=(max+min)/2;
-  let h,s;
-  if(max===min){ h=0; s=0; }
-  else {
-    const d=max-min;
-    s = l>0.5 ? d/(2-max-min) : d/(max+min);
-    switch(max){
-      case r: h=((g-b)/d+(g<b?6:0))/6; break;
-      case g: h=((b-r)/d+2)/6; break;
-      default:h=((r-g)/d+4)/6;
+/* ── Theme-based config (random variant each run) ──────────────────────── */
+function buildThemeConfig(baseConfig, appNum, variant) {
+  const idx = String(appNum).padStart(2, '0');
+  return {
+    appId:          `${variant.id}_app_${idx}`,
+    appName:        variant.appName,
+    appDescription: variant.appDescription,
+    version:        baseConfig.version,
+    appNum,
+    port:           3000 + appNum,
+    baseUrl:        `/app${appNum}`,
+    outputDir:      `app${appNum}`,
+    theme: {
+      primaryColor:   variant.theme.primaryColor,
+      secondaryColor: variant.theme.secondaryColor,
+      accentColor:    variant.theme.accentColor,
+      fontFamily:     variant.theme.fontFamily || baseConfig.theme.fontFamily,
+      borderRadius:   variant.theme.borderRadius || baseConfig.theme.borderRadius,
+    },
+    branding: {
+      logoText: variant.branding.logoText,
+      tagline:  variant.branding.tagline,
+    },
+    features: { ...baseConfig.features },
+    themeKind: variant.id,
+    themeTokens: {
+      THEME_PRIMARY:  variant.theme.primaryColor,
+      THEME_ACCENT:   variant.theme.accentColor,
+      THEME_BG:       variant.theme.backgroundColor,
+      THEME_CARD:     variant.theme.cardColor,
+      THEME_HEADING:  variant.theme.headingColor,
+      THEME_ICON_SET: variant.iconSet,
+    },
+    themeMeta: {
+      name:    variant.appName,
+      tagline: variant.branding.tagline,
+      iconSet: variant.iconSet,
+      variant: variant.variant,   // ← which of the 3 was chosen
+    },
+    themeData: variant.data,
+  };
+}
+
+/* ── Public API ────────────────────────────────────────────────────────── */
+function generateForApps(baseConfig, appNumbers) {
+  if (!fs.existsSync(CONFIGS_DIR)) fs.mkdirSync(CONFIGS_DIR, { recursive: true });
+
+  const configs    = [];
+  const normalized = Array.from(new Set(appNumbers)).sort((a, b) => a - b);
+
+  normalized.forEach((appNum) => {
+    const category = THEME_MAP[appNum] || 'quran';
+    let config;
+
+    if (category === 'quran') {
+      config = buildQuranConfig(baseConfig, appNum);
+    } else {
+      // ── Random variant pick ───────────────────────────────────────
+      const variant = pickRandom(category);
+      if (!variant) {
+        // Fallback: quran if registry missing
+        config = buildQuranConfig(baseConfig, appNum);
+      } else {
+        config = buildThemeConfig(baseConfig, appNum, variant);
+      }
     }
-  }
-  const newH = (h*360 + degrees) % 360;
-  return hslToHex(newH, s*100, l*100);
-}
 
-function complementary(hex) {
-  return rotateHue(hex, 180);
-}
-
-// ── Config generator ─────────────────────────────────────────────────────────
-function generate(baseConfig, count) {
-  const configsDir = path.join(__dirname, '..', 'configs');
-  if (!fs.existsSync(configsDir)) fs.mkdirSync(configsDir, { recursive: true });
-
-  const configs = [];
-  const baseHue  = 125; // green
-  const baseSat  = 56;
-  const baseLit  = 23;
-  const hueStep  = Math.floor(360 / Math.max(count, 1));
-
-  for (let i = 1; i <= count; i++) {
-    const idx    = String(i).padStart(2, '0');
-    const appNum = i;
-    const hue    = (baseHue + (i - 1) * hueStep) % 360;
-    const primary   = hslToHex(hue, baseSat, baseLit);
-    const secondary = hslToHex((hue + 180) % 360, 70, 55);
-    const accent    = hslToHex((hue + 30) % 360, 80, 60);
-
-    const config = {
-      appId:          `quran_app_${idx}`,
-      appName:        `Al-Quran \u2014 Edition ${idx}`,
-      appDescription: baseConfig.appDescription,
-      version:        baseConfig.version,
-      appNum,
-      port:           3000 + i,
-      baseUrl:        `/app${i}`,
-      outputDir:      `app${i}`,
-      theme: {
-        primaryColor:    primary,
-        secondaryColor:  secondary,
-        accentColor:     accent,
-        fontFamily:      baseConfig.theme.fontFamily,
-        borderRadius:    baseConfig.theme.borderRadius,
-      },
-      branding: {
-        logoText: baseConfig.branding.logoText,
-        tagline:  baseConfig.branding.tagline,
-      },
-      features: { ...baseConfig.features },
-    };
-
-    // Write config file (without data — data is read from base at build time)
-    const outPath = path.join(configsDir, `app_${idx}.json`);
+    const idx     = String(appNum).padStart(2, '0');
+    const outPath = path.join(CONFIGS_DIR, `app_${idx}.json`);
     fs.writeFileSync(outPath, JSON.stringify(config, null, 2), 'utf-8');
     configs.push(config);
-  }
+
+    // Log which variant was chosen so it appears in the dashboard logs
+    const label = config.themeMeta
+      ? `${config.themeMeta.name} [${config.themeMeta.variant}]`
+      : config.appName;
+    require('./logger').decision(
+      'CONFIG_GEN',
+      `App${appNum} → ${label}  |  primary: ${config.theme.primaryColor}`,
+    );
+  });
 
   return configs;
 }
 
-module.exports = { generate };
+function generate(baseConfig, count) {
+  const appNumbers = Array.from({ length: count }, (_, i) => i + 1);
+  return generateForApps(baseConfig, appNumbers);
+}
+
+module.exports = { generate, generateForApps };

@@ -1,22 +1,22 @@
 {
-  "appId": "quran_app_01",
-  "appName": "Al-Quran — Edition 01",
-  "appDescription": "Holy Quran with Urdu Translation and Tafseer",
+  "appId": "shopping_app_01",
+  "appName": "GreenCart",
+  "appDescription": "Modern shopping catalog with curated essentials and fast checkout.",
   "version": "1.0.0",
   "appNum": 1,
   "port": 3001,
   "baseUrl": "/app1",
   "outputDir": "app1",
   "theme": {
-    "primaryColor": "#1a5b1f",
-    "secondaryColor": "#dd3ccf",
-    "accentColor": "#47eba7",
-    "fontFamily": "Amiri",
+    "primaryColor": "#10b981",
+    "secondaryColor": "#064e3b",
+    "accentColor": "#f59e0b",
+    "fontFamily": "Inter",
     "borderRadius": 14
   },
   "branding": {
-    "logoText": "📖 Al-Quran",
-    "tagline": "Read, Reflect, Remember"
+    "logoText": "GreenCart",
+    "tagline": "Smart picks, fast checkout"
   },
   "features": {
     "authentication": false,
@@ -24,5 +24,65 @@
     "offlineMode": true,
     "pushNotifications": false,
     "analytics": false
+  },
+  "themeKind": "shopping",
+  "themeTokens": {
+    "THEME_PRIMARY": "#10b981",
+    "THEME_ACCENT": "#f59e0b",
+    "THEME_BG": "#0b1210",
+    "THEME_CARD": "#111c17",
+    "THEME_HEADING": "#d1fae5",
+    "THEME_ICON_SET": "cart"
+  },
+  "themeMeta": {
+    "name": "GreenCart",
+    "tagline": "Smart picks, fast checkout",
+    "iconSet": "cart"
+  },
+  "themeData": {
+    "categories": [
+      "Fresh",
+      "Home",
+      "Electronics",
+      "Beauty",
+      "Fitness"
+    ],
+    "products": [
+      {
+        "id": "p01",
+        "name": "Organic Olive Oil",
+        "price": 12.5,
+        "rating": 4.6,
+        "tag": "Best Seller"
+      },
+      {
+        "id": "p02",
+        "name": "Ceramic Mug Set",
+        "price": 18,
+        "rating": 4.4,
+        "tag": "New"
+      },
+      {
+        "id": "p03",
+        "name": "Wireless Earbuds",
+        "price": 59,
+        "rating": 4.8,
+        "tag": "Top Rated"
+      },
+      {
+        "id": "p04",
+        "name": "Vitamin C Serum",
+        "price": 22,
+        "rating": 4.5,
+        "tag": "Glow"
+      },
+      {
+        "id": "p05",
+        "name": "Yoga Mat Pro",
+        "price": 35,
+        "rating": 4.7,
+        "tag": "Eco"
+      }
+    ]
   }
 }

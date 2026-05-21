@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.quranapp01">
-    <application android:label="Al-Quran — Edition 01"
+    package="com.shoppingapp01">
+    <application android:label="GreenCart"
                  android:theme="@style/AppTheme">
         <activity android:name=".MainActivity"
-                  android:label="Al-Quran — Edition 01">
+                  android:label="GreenCart">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

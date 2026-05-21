@@ -1,127 +1,108 @@
-import React, { useState, useMemo } from 'react';
-import {
-  View, Text, StyleSheet, FlatList, TouchableOpacity,
-  StatusBar, Platform,
-} from 'react-native';
+import React, { useState } from 'react';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { COLORS, FONTS, SPACING, RADIUS } from '../theme/colors';
-import SearchBar   from '../components/SearchBar';
-import quranData  from '../data/quranData';
+import themeData from '../data/themeData';
+import HabitRow from '../components/HabitRow';
 
-// Build surah index from flat data
-function buildSurahIndex(data) {
-  const map = new Map();
-  data.forEach(ayah => {
-    if (!map.has(ayah.surahNumber)) {
-      map.set(ayah.surahNumber, {
-        surahNumber: ayah.surahNumber,
-        surahName:   ayah.surahName,
-        category:    ayah.category,
-        parahNumber: ayah.parahNumber,
-        ayahCount:   0,
-      });
-    }
-    map.get(ayah.surahNumber).ayahCount++;
-  });
-  return Array.from(map.values()).sort((a,b) => a.surahNumber - b.surahNumber);
-}
+const DAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 
-const ALL_SURAHS = buildSurahIndex(quranData);
+export default function HomeScreen() {
+  const initialHabits = (themeData.habits || []).map(h => ({ ...h }));
+  const [habits, setHabits] = useState(initialHabits);
 
-export default function HomeScreen({ navigation }) {
-  const [query, setQuery] = useState('');
+  const todayDoneCount = habits.filter(h => h.checkedToday).length;
+  const totalCount     = habits.length;
+  const pct            = totalCount > 0 ? Math.round((todayDoneCount / totalCount) * 100) : 0;
 
-  const filtered = useMemo(() => {
-    if (!query.trim()) return ALL_SURAHS;
-    const q = query.toLowerCase();
-    return ALL_SURAHS.filter(s =>
-      s.category.toLowerCase().includes(q) ||
-      s.surahName.includes(query) ||
-      String(s.surahNumber).includes(q)
-    );
-  }, [query]);
-
-  const renderSurah = ({ item, index }) => (
-    <TouchableOpacity
-      style={[styles.card, index % 2 === 0 && styles.cardAlt]}
-      onPress={() => navigation.navigate('AyahList', { surah: item })}
-      activeOpacity={0.75}
-    >
-      <View style={styles.numBadge}>
-        <Text style={styles.numText}>{item.surahNumber}</Text>
-      </View>
-      <View style={styles.cardBody}>
-        <Text style={styles.catText}>{item.category}</Text>
-        <Text style={styles.ayahCount}>{item.ayahCount} Ayahs · Parah {item.parahNumber}</Text>
-      </View>
-      <View style={styles.arabicWrap}>
-        <Text style={styles.arabicName}>{item.surahName}</Text>
-      </View>
-    </TouchableOpacity>
+  const toggle = (id) => setHabits(prev =>
+    prev.map(h => h.id === id ? { ...h, checkedToday: !h.checkedToday,
+      streak: !h.checkedToday ? h.streak + 1 : Math.max(0, h.streak - 1) } : h)
   );
+
+  const today = new Date();
+  const dayName = today.toLocaleDateString('en-US', { weekday: 'long' });
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
-      <StatusBar barStyle="light-content" backgroundColor={COLORS.primary} />
-
       {/* Header */}
       <View style={styles.header}>
-        <View style={styles.headerContent}>
-          <Text style={styles.logoText}>📖 Al-Quran</Text>
-          <Text style={styles.tagline}>Read, Reflect, Remember</Text>
+        <View>
+          <Text style={styles.logo}>⚡ StreakLab</Text>
+          <Text style={styles.tagline}>Small steps, big wins</Text>
         </View>
-        <View style={styles.badge}>
-          <Text style={styles.badgeText}>Edition 5</Text>
+        <View style={styles.dayBadge}>
+          <Text style={styles.dayText}>{dayName.slice(0,3).toUpperCase()}</Text>
         </View>
       </View>
 
-      {/* Search */}
-      <SearchBar value={query} onChangeText={setQuery} placeholder="Search Surah or number..." />
-
-      {/* Stats bar */}
-      <View style={styles.statsBar}>
-        <Text style={styles.statsText}>📖 {filtered.length} Surahs · {quranData.length} Ayahs</Text>
-      </View>
-
-      {/* Surah list */}
-      <FlatList
-        data={filtered}
-        keyExtractor={s => String(s.surahNumber)}
-        renderItem={renderSurah}
-        contentContainerStyle={styles.list}
-        showsVerticalScrollIndicator={false}
-        ItemSeparatorComponent={() => <View style={styles.sep} />}
-        ListEmptyComponent={
-          <View style={styles.empty}>
-            <Text style={styles.emptyText}>No surahs found</Text>
+      <ScrollView showsVerticalScrollIndicator={false}>
+        {/* Progress Hero */}
+        <View style={styles.progressCard}>
+          <View style={styles.progressTop}>
+            <View>
+              <Text style={styles.progressTitle}>Today's Progress</Text>
+              <Text style={styles.progressSub}>{todayDoneCount} of {totalCount} complete</Text>
+            </View>
+            <Text style={styles.progressPct}>{pct}%</Text>
           </View>
-        }
-      />
+          <View style={styles.progressTrack}>
+            <View style={[styles.progressFill, { width: `${pct}%` }]} />
+          </View>
+
+          {/* Week calendar strip */}
+          <View style={styles.weekRow}>
+            {DAYS.map((d, i) => {
+              const isToday = i === (today.getDay() + 6) % 7;
+              return (
+                <View key={i} style={[styles.dayDot, isToday && styles.dayDotToday]}>
+                  <Text style={[styles.dayLabel, isToday && styles.dayLabelToday]}>{d}</Text>
+                </View>
+              );
+            })}
+          </View>
+        </View>
+
+        {/* Habits */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Today</Text>
+          {habits.map(item => (
+            <HabitRow key={item.id} habit={item} onToggle={() => toggle(item.id)} />
+          ))}
+        </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  safe:         { flex: 1, backgroundColor: COLORS.background },
-  header:       { backgroundColor: COLORS.primary, paddingHorizontal: SPACING.md, paddingVertical: SPACING.md, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  headerContent:{ flex: 1 },
-  logoText:     { fontFamily: FONTS.arabic, fontSize: 22, color: COLORS.white, fontWeight: '700' },
-  tagline:      { fontFamily: FONTS.ui, fontSize: 11, color: 'rgba(255,255,255,0.75)', marginTop: 2 },
-  badge:        { backgroundColor: 'rgba(255,255,255,0.2)', borderRadius: RADIUS.full, paddingHorizontal: 10, paddingVertical: 4 },
-  badgeText:    { fontFamily: FONTS.ui, fontSize: 11, color: COLORS.white, fontWeight: '600' },
-  statsBar:     { paddingHorizontal: SPACING.md, paddingVertical: SPACING.sm, backgroundColor: COLORS.surface },
-  statsText:    { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted },
-  list:         { paddingBottom: SPACING.xl },
-  card:         { flexDirection: 'row', alignItems: 'center', paddingHorizontal: SPACING.md, paddingVertical: SPACING.sm + 4, backgroundColor: COLORS.surface },
-  cardAlt:      { backgroundColor: COLORS.card },
-  numBadge:     { width: 40, height: 40, borderRadius: RADIUS.full, backgroundColor: COLORS.primary, alignItems: 'center', justifyContent: 'center', marginRight: SPACING.md },
-  numText:      { fontFamily: FONTS.ui, fontSize: 13, color: COLORS.white, fontWeight: '700' },
-  cardBody:     { flex: 1 },
-  catText:      { fontFamily: FONTS.ui, fontSize: 15, color: COLORS.textPrimary, fontWeight: '600' },
-  ayahCount:    { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted, marginTop: 2 },
-  arabicWrap:   { marginLeft: SPACING.sm },
-  arabicName:   { fontFamily: FONTS.arabic, fontSize: 22, color: COLORS.secondary, textAlign: 'right' },
-  sep:          { height: 1, backgroundColor: COLORS.divider },
-  empty:        { padding: SPACING.xl, alignItems: 'center' },
-  emptyText:    { fontFamily: FONTS.ui, color: COLORS.textMuted, fontSize: 14 },
+  safe:           { flex: 1, backgroundColor: COLORS.background },
+  header:         { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center',
+                    padding: SPACING.lg, backgroundColor: COLORS.card,
+                    borderBottomWidth: 1, borderColor: COLORS.border },
+  logo:           { fontFamily: FONTS.ui, fontSize: 20, color: COLORS.heading, fontWeight: '700' },
+  tagline:        { fontFamily: FONTS.ui, fontSize: 11, color: COLORS.textMuted, marginTop: 2 },
+  dayBadge:       { backgroundColor: COLORS.primary, paddingHorizontal: 12, paddingVertical: 5,
+                    borderRadius: RADIUS.md },
+  dayText:        { fontFamily: FONTS.ui, fontSize: 12, color: '#fff', fontWeight: '700',
+                    letterSpacing: 1 },
+  progressCard:   { margin: SPACING.lg, padding: SPACING.lg, backgroundColor: COLORS.card,
+                    borderRadius: RADIUS.lg, borderWidth: 1, borderColor: COLORS.border },
+  progressTop:    { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start',
+                    marginBottom: SPACING.md },
+  progressTitle:  { fontFamily: FONTS.ui, fontSize: 16, color: COLORS.heading, fontWeight: '700' },
+  progressSub:    { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted, marginTop: 2 },
+  progressPct:    { fontFamily: FONTS.ui, fontSize: 32, color: COLORS.accent, fontWeight: '700' },
+  progressTrack:  { height: 8, backgroundColor: 'rgba(255,255,255,0.06)', borderRadius: RADIUS.full,
+                    marginBottom: SPACING.md },
+  progressFill:   { height: 8, backgroundColor: COLORS.accent, borderRadius: RADIUS.full },
+  weekRow:        { flexDirection: 'row', justifyContent: 'space-between' },
+  dayDot:         { width: 32, height: 32, borderRadius: 8, alignItems: 'center',
+                    justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.05)' },
+  dayDotToday:    { backgroundColor: COLORS.primary },
+  dayLabel:       { fontFamily: FONTS.ui, fontSize: 11, color: COLORS.textMuted, fontWeight: '600' },
+  dayLabelToday:  { color: '#fff' },
+  section:        { paddingHorizontal: SPACING.lg, paddingBottom: SPACING.xxl },
+  sectionTitle:   { fontFamily: FONTS.ui, fontSize: 15, color: COLORS.heading,
+                    fontWeight: '700', marginBottom: SPACING.sm },
 });

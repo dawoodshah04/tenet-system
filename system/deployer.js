@@ -57,9 +57,16 @@ app.get('/api/status', (req, res) => {
 });
 
 app.post('/api/generate', (req, res) => {
-  const count = Number(req.body && req.body.count);
-  if (!Number.isFinite(count) || count < 1) {
-    return res.status(400).json({ error: 'count must be a positive number' });
+  const apps = Array.isArray(req.body && req.body.apps) ? req.body.apps : [];
+  const appNumbers = apps
+    .map(n => Number(n))
+    .filter(n => Number.isFinite(n) && n > 0);
+
+  if (appNumbers.length === 0) {
+    return res.status(400).json({ error: 'apps must be a non-empty array of numbers' });
+  }
+  if (appNumbers.includes(2)) {
+    return res.status(400).json({ error: 'app02 is locked to Quran and cannot be regenerated' });
   }
 
   const master = require('./master');
@@ -81,15 +88,15 @@ app.post('/api/generate', (req, res) => {
     return res.status(500).json({ error: 'failed to read base config' });
   }
 
-  const configs = configGenerator.generate(baseConfig, count);
+  const configs = configGenerator.generateForApps(baseConfig, appNumbers);
   appConfigs = configs;
   deployedApps.clear();
 
   const cpuCores = os.cpus().length;
-  const workers = Math.max(1, Math.min(Math.floor(cpuCores / 2), count));
+  const workers = Math.max(1, Math.min(Math.floor(cpuCores / 2), appNumbers.length));
 
   if (systemCapacity) {
-    systemCapacity.recommendedAppCount = count;
+    systemCapacity.recommendedAppCount = appNumbers.length;
     systemCapacity.recommendedWorkers = workers;
   } else {
     systemCapacity = {
@@ -98,15 +105,15 @@ app.post('/api/generate', (req, res) => {
       freeMemGB: os.freemem() / (1024 ** 3),
       gpuAvailable: false,
       gpuName: null,
-      recommendedAppCount: count,
+      recommendedAppCount: appNumbers.length,
       recommendedWorkers: workers,
       decision: 'MANUAL_TRIGGER',
     };
   }
 
   master.init(configs, { recommendedWorkers: workers });
-  logger.info('DEPLOYER', 'MANUAL_GENERATE', `Triggered generation for ${count} apps`);
-  return res.json({ ok: true, count });
+  logger.info('DEPLOYER', 'MANUAL_GENERATE', `Triggered generation for apps: ${appNumbers.join(', ')}`);
+  return res.json({ ok: true, apps: appNumbers });
 });
 
 // ── Dashboard UI ──────────────────────────────────────────────────────────────

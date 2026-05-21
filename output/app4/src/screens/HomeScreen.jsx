@@ -1,127 +1,107 @@
-import React, { useState, useMemo } from 'react';
-import {
-  View, Text, StyleSheet, FlatList, TouchableOpacity,
-  StatusBar, Platform,
-} from 'react-native';
+import React, { useState } from 'react';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { COLORS, FONTS, SPACING, RADIUS } from '../theme/colors';
-import SearchBar   from '../components/SearchBar';
-import quranData  from '../data/quranData';
+import themeData from '../data/themeData';
+import RecipeCard from '../components/RecipeCard';
 
-// Build surah index from flat data
-function buildSurahIndex(data) {
-  const map = new Map();
-  data.forEach(ayah => {
-    if (!map.has(ayah.surahNumber)) {
-      map.set(ayah.surahNumber, {
-        surahNumber: ayah.surahNumber,
-        surahName:   ayah.surahName,
-        category:    ayah.category,
-        parahNumber: ayah.parahNumber,
-        ayahCount:   0,
-      });
-    }
-    map.get(ayah.surahNumber).ayahCount++;
-  });
-  return Array.from(map.values()).sort((a,b) => a.surahNumber - b.surahNumber);
-}
+const ALL_TAGS = ['All', 'vegan', 'quick', 'comfort', 'fresh'];
 
-const ALL_SURAHS = buildSurahIndex(quranData);
+export default function HomeScreen() {
+  const recipes = themeData.recipes || [];
+  const [tag, setTag]       = useState('All');
+  const [saved, setSaved]   = useState([]);
 
-export default function HomeScreen({ navigation }) {
-  const [query, setQuery] = useState('');
+  const filtered = tag === 'All'
+    ? recipes
+    : recipes.filter(r => r.tags && r.tags.includes(tag));
 
-  const filtered = useMemo(() => {
-    if (!query.trim()) return ALL_SURAHS;
-    const q = query.toLowerCase();
-    return ALL_SURAHS.filter(s =>
-      s.category.toLowerCase().includes(q) ||
-      s.surahName.includes(query) ||
-      String(s.surahNumber).includes(q)
-    );
-  }, [query]);
-
-  const renderSurah = ({ item, index }) => (
-    <TouchableOpacity
-      style={[styles.card, index % 2 === 0 && styles.cardAlt]}
-      onPress={() => navigation.navigate('AyahList', { surah: item })}
-      activeOpacity={0.75}
-    >
-      <View style={styles.numBadge}>
-        <Text style={styles.numText}>{item.surahNumber}</Text>
-      </View>
-      <View style={styles.cardBody}>
-        <Text style={styles.catText}>{item.category}</Text>
-        <Text style={styles.ayahCount}>{item.ayahCount} Ayahs · Parah {item.parahNumber}</Text>
-      </View>
-      <View style={styles.arabicWrap}>
-        <Text style={styles.arabicName}>{item.surahName}</Text>
-      </View>
-    </TouchableOpacity>
-  );
+  const toggleSave = (id) =>
+    setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]);
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
-      <StatusBar barStyle="light-content" backgroundColor={COLORS.primary} />
-
       {/* Header */}
       <View style={styles.header}>
-        <View style={styles.headerContent}>
-          <Text style={styles.logoText}>📖 Al-Quran</Text>
-          <Text style={styles.tagline}>Read, Reflect, Remember</Text>
+        <View>
+          <Text style={styles.logo}>🍽️ WarmPlate</Text>
+          <Text style={styles.tagline}>Cook simple. Eat well.</Text>
         </View>
-        <View style={styles.badge}>
-          <Text style={styles.badgeText}>Edition 4</Text>
-        </View>
-      </View>
-
-      {/* Search */}
-      <SearchBar value={query} onChangeText={setQuery} placeholder="Search Surah or number..." />
-
-      {/* Stats bar */}
-      <View style={styles.statsBar}>
-        <Text style={styles.statsText}>📖 {filtered.length} Surahs · {quranData.length} Ayahs</Text>
-      </View>
-
-      {/* Surah list */}
-      <FlatList
-        data={filtered}
-        keyExtractor={s => String(s.surahNumber)}
-        renderItem={renderSurah}
-        contentContainerStyle={styles.list}
-        showsVerticalScrollIndicator={false}
-        ItemSeparatorComponent={() => <View style={styles.sep} />}
-        ListEmptyComponent={
-          <View style={styles.empty}>
-            <Text style={styles.emptyText}>No surahs found</Text>
+        {saved.length > 0 && (
+          <View style={styles.savedBadge}>
+            <Text style={styles.savedText}>♥ {saved.length}</Text>
           </View>
-        }
-      />
+        )}
+      </View>
+
+      <ScrollView showsVerticalScrollIndicator={false}>
+        {/* Hero */}
+        <View style={styles.hero}>
+          <Text style={styles.heroEmoji}>🍳</Text>
+          <View style={styles.heroText}>
+            <Text style={styles.heroTitle}>What's cooking today?</Text>
+            <Text style={styles.heroSub}>{recipes.length} recipes ready to make</Text>
+          </View>
+        </View>
+
+        {/* Tag filter */}
+        <ScrollView horizontal showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.tagRow}>
+          {ALL_TAGS.map(t => (
+            <TouchableOpacity key={t}
+              style={[styles.pill, tag === t && styles.pillActive]}
+              onPress={() => setTag(t)} activeOpacity={0.75}>
+              <Text style={[styles.pillText, tag === t && styles.pillTextActive]}>{t}</Text>
+            </TouchableOpacity>
+          ))}
+        </ScrollView>
+
+        {/* Recipes */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Featured Recipes</Text>
+          {filtered.map(item => (
+            <RecipeCard key={item.id} recipe={item}
+              saved={saved.includes(item.id)}
+              onSave={() => toggleSave(item.id)} />
+          ))}
+          {filtered.length === 0 && (
+            <View style={styles.empty}>
+              <Text style={styles.emptyText}>No "{tag}" recipes found</Text>
+            </View>
+          )}
+        </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  safe:         { flex: 1, backgroundColor: COLORS.background },
-  header:       { backgroundColor: COLORS.primary, paddingHorizontal: SPACING.md, paddingVertical: SPACING.md, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  headerContent:{ flex: 1 },
-  logoText:     { fontFamily: FONTS.arabic, fontSize: 22, color: COLORS.white, fontWeight: '700' },
-  tagline:      { fontFamily: FONTS.ui, fontSize: 11, color: 'rgba(255,255,255,0.75)', marginTop: 2 },
-  badge:        { backgroundColor: 'rgba(255,255,255,0.2)', borderRadius: RADIUS.full, paddingHorizontal: 10, paddingVertical: 4 },
-  badgeText:    { fontFamily: FONTS.ui, fontSize: 11, color: COLORS.white, fontWeight: '600' },
-  statsBar:     { paddingHorizontal: SPACING.md, paddingVertical: SPACING.sm, backgroundColor: COLORS.surface },
-  statsText:    { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted },
-  list:         { paddingBottom: SPACING.xl },
-  card:         { flexDirection: 'row', alignItems: 'center', paddingHorizontal: SPACING.md, paddingVertical: SPACING.sm + 4, backgroundColor: COLORS.surface },
-  cardAlt:      { backgroundColor: COLORS.card },
-  numBadge:     { width: 40, height: 40, borderRadius: RADIUS.full, backgroundColor: COLORS.primary, alignItems: 'center', justifyContent: 'center', marginRight: SPACING.md },
-  numText:      { fontFamily: FONTS.ui, fontSize: 13, color: COLORS.white, fontWeight: '700' },
-  cardBody:     { flex: 1 },
-  catText:      { fontFamily: FONTS.ui, fontSize: 15, color: COLORS.textPrimary, fontWeight: '600' },
-  ayahCount:    { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted, marginTop: 2 },
-  arabicWrap:   { marginLeft: SPACING.sm },
-  arabicName:   { fontFamily: FONTS.arabic, fontSize: 22, color: COLORS.secondary, textAlign: 'right' },
-  sep:          { height: 1, backgroundColor: COLORS.divider },
-  empty:        { padding: SPACING.xl, alignItems: 'center' },
-  emptyText:    { fontFamily: FONTS.ui, color: COLORS.textMuted, fontSize: 14 },
+  safe:          { flex: 1, backgroundColor: COLORS.background },
+  header:        { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center',
+                   padding: SPACING.lg, backgroundColor: COLORS.card,
+                   borderBottomWidth: 1, borderColor: COLORS.border },
+  logo:          { fontFamily: FONTS.display, fontSize: 20, color: COLORS.heading, fontWeight: '700' },
+  tagline:       { fontFamily: FONTS.ui, fontSize: 11, color: COLORS.textMuted, marginTop: 2 },
+  savedBadge:    { backgroundColor: 'rgba(194,113,79,0.2)', paddingHorizontal: 12, paddingVertical: 5,
+                   borderRadius: RADIUS.full, borderWidth: 1, borderColor: COLORS.primary },
+  savedText:     { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.primary, fontWeight: '700' },
+  hero:          { flexDirection: 'row', alignItems: 'center', gap: SPACING.md,
+                   margin: SPACING.lg, padding: SPACING.lg,
+                   backgroundColor: COLORS.card, borderRadius: RADIUS.lg,
+                   borderWidth: 1, borderColor: COLORS.border },
+  heroEmoji:     { fontSize: 40 },
+  heroText:      { flex: 1 },
+  heroTitle:     { fontFamily: FONTS.display, fontSize: 16, color: COLORS.heading, fontWeight: '700' },
+  heroSub:       { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted, marginTop: 4 },
+  tagRow:        { gap: SPACING.sm, paddingHorizontal: SPACING.lg, paddingBottom: SPACING.sm },
+  pill:          { paddingHorizontal: SPACING.md, paddingVertical: 6, borderRadius: RADIUS.full,
+                   backgroundColor: COLORS.card, borderWidth: 1, borderColor: COLORS.border },
+  pillActive:    { backgroundColor: COLORS.primary, borderColor: COLORS.primary },
+  pillText:      { fontFamily: FONTS.ui, fontSize: 12, color: COLORS.textMuted },
+  pillTextActive:{ color: '#fff', fontWeight: '700' },
+  section:       { paddingHorizontal: SPACING.lg, paddingBottom: SPACING.xxl },
+  sectionTitle:  { fontFamily: FONTS.display, fontSize: 16, color: COLORS.heading,
+                   fontWeight: '700', marginBottom: SPACING.md },
+  empty:         { padding: SPACING.xl, alignItems: 'center' },
+  emptyText:     { fontFamily: FONTS.ui, fontSize: 13, color: COLORS.textMuted },
 });

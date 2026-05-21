@@ -1,22 +1,22 @@
 {
-  "appId": "quran_app_04",
-  "appName": "Al-Quran — Edition 04",
-  "appDescription": "Holy Quran with Urdu Translation and Tafseer",
+  "appId": "recipe_app_04",
+  "appName": "WarmPlate",
+  "appDescription": "Minimal recipe discovery with cozy visuals and quick cook times.",
   "version": "1.0.0",
   "appNum": 4,
   "port": 3004,
   "baseUrl": "/app4",
   "outputDir": "app4",
   "theme": {
-    "primaryColor": "#5b1a2f",
-    "secondaryColor": "#3cddaa",
-    "accentColor": "#eb6547",
-    "fontFamily": "Amiri",
-    "borderRadius": 14
+    "primaryColor": "#c2714f",
+    "secondaryColor": "#7c3f2a",
+    "accentColor": "#f2b07a",
+    "fontFamily": "Georgia",
+    "borderRadius": 16
   },
   "branding": {
-    "logoText": "📖 Al-Quran",
-    "tagline": "Read, Reflect, Remember"
+    "logoText": "WarmPlate",
+    "tagline": "Cook simple. Eat well."
   },
   "features": {
     "authentication": false,
@@ -24,5 +24,66 @@
     "offlineMode": true,
     "pushNotifications": false,
     "analytics": false
+  },
+  "themeKind": "recipe",
+  "themeTokens": {
+    "THEME_PRIMARY": "#c2714f",
+    "THEME_ACCENT": "#f2b07a",
+    "THEME_BG": "#14100d",
+    "THEME_CARD": "#1b1511",
+    "THEME_HEADING": "#f7d7c2",
+    "THEME_ICON_SET": "recipe"
+  },
+  "themeMeta": {
+    "name": "WarmPlate",
+    "tagline": "Cook simple. Eat well.",
+    "iconSet": "recipe"
+  },
+  "themeData": {
+    "recipes": [
+      {
+        "id": "R-01",
+        "name": "Roasted Tomato Pasta",
+        "time": "25 min",
+        "tags": [
+          "vegan",
+          "quick"
+        ],
+        "ingredients": [
+          "tomatoes",
+          "garlic",
+          "basil",
+          "pasta"
+        ]
+      },
+      {
+        "id": "R-02",
+        "name": "Creamy Lentil Soup",
+        "time": "35 min",
+        "tags": [
+          "comfort"
+        ],
+        "ingredients": [
+          "lentils",
+          "onion",
+          "carrot",
+          "cream"
+        ]
+      },
+      {
+        "id": "R-03",
+        "name": "Honey Citrus Salad",
+        "time": "10 min",
+        "tags": [
+          "fresh"
+        ],
+        "ingredients": [
+          "orange",
+          "mint",
+          "honey",
+          "almonds"
+        ]
+      }
+    ]
   }
 }

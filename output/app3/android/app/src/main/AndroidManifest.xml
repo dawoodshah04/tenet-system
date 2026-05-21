@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.quranapp03">
-    <application android:label="Al-Quran — Edition 03"
+    package="com.cargoapp03">
+    <application android:label="CargoPulse"
                  android:theme="@style/AppTheme">
         <activity android:name=".MainActivity"
-                  android:label="Al-Quran — Edition 03">
+                  android:label="CargoPulse">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

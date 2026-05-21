@@ -226,3 +226,405 @@
 {"ts":"2026-05-21T04:43:06.183Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building quran_app_02 (npm install + webpack)...","data":{}}
 {"ts":"2026-05-21T04:44:32.133Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"quran_app_02 built in 85.9s","data":{}}
 {"ts":"2026-05-21T04:44:32.137Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"quran_app_02 → http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-21T05:16:59.964Z","level":"INFO","src":"SYSTEM","event":"DEV_SERVER","message":"Starting dashboard server only (no scaffolding)...","data":{}}
+{"ts":"2026-05-21T05:16:59.978Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"\n🌐 Dashboard: http://localhost:3000/","data":{}}
+{"ts":"2026-05-21T05:16:59.979Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App1 (after build): http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T05:16:59.980Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App2 (after build): http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-21T05:29:18.366Z","level":"INFO","src":"SYSTEM","event":"DEV_SERVER","message":"Starting dashboard server only (no scaffolding)...","data":{}}
+{"ts":"2026-05-21T05:29:18.378Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"\n🌐 Dashboard: http://localhost:3000/","data":{}}
+{"ts":"2026-05-21T05:29:18.379Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App1 (after build): http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T05:29:18.380Z","level":"INFO","src":"DEPLOYER","event":"SERVER_UP","message":"   App2 (after build): http://localhost:3000/app2","data":{}}
+{"ts":"2026-05-21T05:30:32.080Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → shopping_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-21T05:30:32.081Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_03 → cargo_app_03 (port 3003)","data":{}}
+{"ts":"2026-05-21T05:30:32.081Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_04 → recipe_app_04 (port 3004)","data":{}}
+{"ts":"2026-05-21T05:30:32.082Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_05 → habit_app_05 (port 3005)","data":{}}
+{"ts":"2026-05-21T05:30:32.082Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 4 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-21T05:30:32.293Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-21T05:30:32.306Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-21T05:30:32.307Z","level":"INFO","src":"DEPLOYER","event":"MANUAL_GENERATE","message":"Triggered generation for apps: 1, 3, 4, 5","data":{}}
+{"ts":"2026-05-21T05:30:33.406Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-21T05:30:33.407Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-21T05:30:33.408Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-21T05:30:33.409Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_03 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T05:30:33.410Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.412Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.534Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating shopping_app_01 → output/app1","data":{}}
+{"ts":"2026-05-21T05:30:33.533Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.536Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.542Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating cargo_app_03 → output/app3","data":{}}
+{"ts":"2026-05-21T05:30:33.539Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.541Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.628Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.630Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.630Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.631Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.638Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.641Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.643Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.643Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.644Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.645Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.646Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_03 completed in 235ms","data":{}}
+{"ts":"2026-05-21T05:30:33.650Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ cargo_app_03 scaffolded in output/app3","data":{}}
+{"ts":"2026-05-21T05:30:33.647Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_03 done in 0.2s → output/app3","data":{}}
+{"ts":"2026-05-21T05:30:33.647Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_04 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T05:30:33.654Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating recipe_app_04 → output/app4","data":{}}
+{"ts":"2026-05-21T05:30:33.648Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.650Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.652Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.663Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.664Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.665Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.665Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.670Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.672Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.677Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.677Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.683Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.686Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.694Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ recipe_app_04 scaffolded in output/app4","data":{}}
+{"ts":"2026-05-21T05:30:33.688Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.693Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ shopping_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-21T05:30:33.689Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.689Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.690Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-21T05:30:33.691Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_04 completed in 41ms","data":{}}
+{"ts":"2026-05-21T05:30:33.691Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_04 done in 0.0s → output/app4","data":{}}
+{"ts":"2026-05-21T05:30:33.691Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_05 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T05:30:33.692Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 281ms","data":{}}
+{"ts":"2026-05-21T05:30:33.692Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 0.3s → output/app1","data":{}}
+{"ts":"2026-05-21T05:30:33.693Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.694Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.696Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.706Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.708Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.710Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.711Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.714Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.720Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.722Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.723Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T05:30:33.699Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating habit_app_05 → output/app5","data":{}}
+{"ts":"2026-05-21T05:30:33.729Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ habit_app_05 scaffolded in output/app5","data":{}}
+{"ts":"2026-05-21T05:30:33.724Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_05 completed in 32ms","data":{}}
+{"ts":"2026-05-21T05:30:33.724Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_05 done in 0.0s → output/app5","data":{}}
+{"ts":"2026-05-21T05:30:33.725Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 4 jobs completed!","data":{}}
+{"ts":"2026-05-21T05:30:33.725Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-21T05:30:33.726Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building shopping_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T05:31:16.095Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for shopping_app_01: Command failed: npm install --legacy-peer-deps\nnpm error Invalid Version: \nnpm error A complete log ","data":{}}
+{"ts":"2026-05-21T05:31:26.988Z","level":"ERROR","src":"DEPLOYER","event":"BUILD_FAIL","message":"Webpack failed for shopping_app_01: Command failed: npx webpack --config webpack.config.js\n[webpack-cli] \u001b[31mError: Cannot find module 'caniuse-lite/dist/unpacker/agents'\nRequire stack:\n- E:\\Semester 6\\Parallel and Distributed Computin","data":{}}
+{"ts":"2026-05-21T05:31:26.989Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building cargo_app_03 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T05:33:27.027Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for cargo_app_03: Command failed: npm install --legacy-peer-deps\n","data":{}}
+{"ts":"2026-05-21T05:35:27.060Z","level":"ERROR","src":"DEPLOYER","event":"BUILD_FAIL","message":"Webpack failed for cargo_app_03: Command failed: npx webpack --config webpack.config.js\nCLI for webpack must be installed.\n  webpack-cli (https://github.com/webpack/webpack-cli)\n\nWe will use \"npm\" to install the CLI via \"npm install ","data":{}}
+{"ts":"2026-05-21T06:03:01.070Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → shopping_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-21T06:03:01.071Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_03 → cargo_app_03 (port 3003)","data":{}}
+{"ts":"2026-05-21T06:03:01.071Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_04 → recipe_app_04 (port 3004)","data":{}}
+{"ts":"2026-05-21T06:03:01.071Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_05 → habit_app_05 (port 3005)","data":{}}
+{"ts":"2026-05-21T06:03:01.071Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 4 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-21T06:03:01.093Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-21T06:03:01.103Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-21T06:03:01.104Z","level":"INFO","src":"DEPLOYER","event":"MANUAL_GENERATE","message":"Triggered generation for apps: 1, 3, 4, 5","data":{}}
+{"ts":"2026-05-21T06:03:01.115Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-2 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:03:01.115Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-2 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:03:01.115Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-2","data":{}}
+{"ts":"2026-05-21T06:03:01.125Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-102 registered","data":{}}
+{"ts":"2026-05-21T06:03:01.127Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-1 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:03:01.127Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-1 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:03:01.127Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-1","data":{}}
+{"ts":"2026-05-21T06:03:01.190Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-101 registered","data":{}}
+{"ts":"2026-05-21T06:03:02.059Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-102 is ready","data":{}}
+{"ts":"2026-05-21T06:03:02.059Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-102 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:03:02.060Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-21T06:03:02.060Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_03 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:03:02.062Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-101 is ready","data":{}}
+{"ts":"2026-05-21T06:03:02.062Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_04 started on worker-101 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:03:02.064Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-21T06:03:02.064Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_05 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:03:02.069Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:02.069Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:02.070Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] STARTING 0% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:02.080Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.244Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:02.245Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:02.245Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.246Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] CREATING_DIRS 5% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:02.258Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:02.318Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ROOT_FILES 15% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:02.326Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:02.326Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.964Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.972Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.974Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.975Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:02.976Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:02.981Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.001Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.002Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:03.003Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.004Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.009Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.010Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] THEME 30% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.012Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.012Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.015Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DATA 40% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.016Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] NAVIGATION 55% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.017Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] SCREENS 65% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.019Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:03.026Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.029Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:03.031Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:03:03.032Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_05 completed in 953ms","data":{}}
+{"ts":"2026-05-21T06:03:03.033Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_05 done in 1.0s → output/app5","data":{}}
+{"ts":"2026-05-21T06:03:02.240Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating habit_app_05 → output/app5","data":{}}
+{"ts":"2026-05-21T06:03:03.031Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ habit_app_05 scaffolded in output/app5","data":{}}
+{"ts":"2026-05-21T06:03:03.039Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.043Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] COMPONENTS 80% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.056Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.058Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.061Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:03:03.062Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 994ms","data":{}}
+{"ts":"2026-05-21T06:03:03.062Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 1.0s → output/app1","data":{}}
+{"ts":"2026-05-21T06:03:02.244Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating shopping_app_01 → output/app1","data":{}}
+{"ts":"2026-05-21T06:03:03.064Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ shopping_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-21T06:03:03.068Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] APP_COMPONENT 92% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.078Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ANDROID_SKELETON 97% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.080Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DONE 100% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:03:03.081Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_04 completed in 1012ms","data":{}}
+{"ts":"2026-05-21T06:03:03.081Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_04 done in 1.0s → output/app4","data":{}}
+{"ts":"2026-05-21T06:03:02.242Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating recipe_app_04 → output/app4","data":{}}
+{"ts":"2026-05-21T06:03:03.082Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ recipe_app_04 scaffolded in output/app4","data":{}}
+{"ts":"2026-05-21T06:03:03.087Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.092Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.095Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:03:03.110Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_03 completed in 1041ms","data":{}}
+{"ts":"2026-05-21T06:03:02.243Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating cargo_app_03 → output/app3","data":{}}
+{"ts":"2026-05-21T06:03:03.098Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ cargo_app_03 scaffolded in output/app3","data":{}}
+{"ts":"2026-05-21T06:03:03.110Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_03 done in 1.0s → output/app3","data":{}}
+{"ts":"2026-05-21T06:03:03.110Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 4 jobs completed!","data":{}}
+{"ts":"2026-05-21T06:03:03.111Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-21T06:03:03.112Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building shopping_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T06:03:32.930Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for shopping_app_01: Command failed: npm install --legacy-peer-deps\nnpm error Invalid Version: \nnpm error A complete log ","data":{}}
+{"ts":"2026-05-21T06:05:03.362Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"shopping_app_01 built in 120.3s","data":{}}
+{"ts":"2026-05-21T06:05:03.366Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"shopping_app_01 → http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T06:05:03.367Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building cargo_app_03 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T06:05:37.737Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for cargo_app_03: Command failed: npm install --legacy-peer-deps\nnpm error Cannot read properties of null (reading 'ma","data":{}}
+{"ts":"2026-05-21T06:06:17.404Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"cargo_app_03 built in 74.0s","data":{}}
+{"ts":"2026-05-21T06:06:17.406Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"cargo_app_03 → http://localhost:3000/app3","data":{}}
+{"ts":"2026-05-21T06:10:44.034Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → shopping_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-21T06:10:44.034Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_03 → cargo_app_03 (port 3003)","data":{}}
+{"ts":"2026-05-21T06:10:44.035Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_04 → recipe_app_04 (port 3004)","data":{}}
+{"ts":"2026-05-21T06:10:44.035Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_05 → habit_app_05 (port 3005)","data":{}}
+{"ts":"2026-05-21T06:10:44.035Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 4 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-21T06:10:44.043Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-21T06:10:44.052Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-21T06:10:44.054Z","level":"INFO","src":"DEPLOYER","event":"MANUAL_GENERATE","message":"Triggered generation for apps: 1, 3, 4, 5","data":{}}
+{"ts":"2026-05-21T06:10:44.056Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-102 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:10:44.056Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-102","data":{}}
+{"ts":"2026-05-21T06:10:44.107Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-202 registered","data":{}}
+{"ts":"2026-05-21T06:10:44.108Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-2 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:10:44.108Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-2 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:10:44.108Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-2","data":{}}
+{"ts":"2026-05-21T06:10:44.211Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-102 registered","data":{}}
+{"ts":"2026-05-21T06:10:44.212Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-101 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:10:44.212Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-101","data":{}}
+{"ts":"2026-05-21T06:10:44.224Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-201 registered","data":{}}
+{"ts":"2026-05-21T06:10:44.225Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-1 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:10:44.225Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-1 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:10:44.226Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-1","data":{}}
+{"ts":"2026-05-21T06:10:44.233Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-101 registered","data":{}}
+{"ts":"2026-05-21T06:10:44.733Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-202 is ready","data":{}}
+{"ts":"2026-05-21T06:10:44.734Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-202 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:10:44.735Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-101 is ready","data":{}}
+{"ts":"2026-05-21T06:10:44.736Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_03 started on worker-101 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:10:44.736Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-21T06:10:44.737Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_04 started on worker-2 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:10:44.758Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-201 is ready","data":{}}
+{"ts":"2026-05-21T06:10:44.758Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_05 started on worker-201 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:10:44.807Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:44.808Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] STARTING 0% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:44.808Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] STARTING 0% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:44.868Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-21T06:10:44.876Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-102 is ready","data":{}}
+{"ts":"2026-05-21T06:10:44.978Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] CREATING_DIRS 5% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:44.993Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ROOT_FILES 15% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.016Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] CREATING_DIRS 5% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.023Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.026Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.028Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ROOT_FILES 15% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.098Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] THEME 30% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.129Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] STARTING 0% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.137Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.144Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.146Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.147Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.157Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.179Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.181Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.182Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:10:45.184Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 378ms","data":{}}
+{"ts":"2026-05-21T06:10:45.184Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 0.4s → output/app1","data":{}}
+{"ts":"2026-05-21T06:10:45.018Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating shopping_app_01 → output/app1","data":{}}
+{"ts":"2026-05-21T06:10:45.183Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ shopping_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-21T06:10:45.197Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DATA 40% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.200Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] NAVIGATION 55% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.205Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] SCREENS 65% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.224Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] COMPONENTS 80% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.232Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] APP_COMPONENT 92% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.235Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ANDROID_SKELETON 97% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.239Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DONE 100% (worker-101)","data":{}}
+{"ts":"2026-05-21T06:10:45.241Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_03 completed in 434ms","data":{}}
+{"ts":"2026-05-21T06:10:45.241Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_03 done in 0.4s → output/app3","data":{}}
+{"ts":"2026-05-21T06:10:44.967Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating cargo_app_03 → output/app3","data":{}}
+{"ts":"2026-05-21T06:10:45.239Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ cargo_app_03 scaffolded in output/app3","data":{}}
+{"ts":"2026-05-21T06:10:45.246Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] THEME 30% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.250Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DATA 40% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.254Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] NAVIGATION 55% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.257Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] SCREENS 65% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.273Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] COMPONENTS 80% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.280Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] APP_COMPONENT 92% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.283Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ANDROID_SKELETON 97% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.285Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DONE 100% (worker-2)","data":{}}
+{"ts":"2026-05-21T06:10:45.288Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_04 completed in 481ms","data":{}}
+{"ts":"2026-05-21T06:10:45.289Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_04 done in 0.5s → output/app4","data":{}}
+{"ts":"2026-05-21T06:10:45.012Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating recipe_app_04 → output/app4","data":{}}
+{"ts":"2026-05-21T06:10:45.284Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ recipe_app_04 scaffolded in output/app4","data":{}}
+{"ts":"2026-05-21T06:10:45.381Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] CREATING_DIRS 5% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.384Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ROOT_FILES 15% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.421Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] THEME 30% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.428Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DATA 40% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.429Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] NAVIGATION 55% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.430Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] SCREENS 65% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.465Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] COMPONENTS 80% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.473Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] APP_COMPONENT 92% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.381Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating habit_app_05 → output/app5","data":{}}
+{"ts":"2026-05-21T06:10:45.480Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ habit_app_05 scaffolded in output/app5","data":{}}
+{"ts":"2026-05-21T06:10:45.475Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ANDROID_SKELETON 97% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.478Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DONE 100% (worker-201)","data":{}}
+{"ts":"2026-05-21T06:10:45.480Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_05 completed in 350ms","data":{}}
+{"ts":"2026-05-21T06:10:45.480Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_05 done in 0.3s → output/app5","data":{}}
+{"ts":"2026-05-21T06:10:45.480Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 4 jobs completed!","data":{}}
+{"ts":"2026-05-21T06:10:45.480Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-21T06:10:45.481Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building shopping_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T06:11:11.725Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for shopping_app_01: Command failed: npm install --legacy-peer-deps\nnpm error Invalid Version: \nnpm error A complete log ","data":{}}
+{"ts":"2026-05-21T06:11:39.639Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"shopping_app_01 built in 54.2s","data":{}}
+{"ts":"2026-05-21T06:11:39.640Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"shopping_app_01 → http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T06:11:39.641Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building cargo_app_03 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T06:12:19.965Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for cargo_app_03: Command failed: npm install --legacy-peer-deps\nnpm error Cannot read properties of null (reading 'ma","data":{}}
+{"ts":"2026-05-21T06:13:36.240Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"cargo_app_03 built in 116.6s","data":{}}
+{"ts":"2026-05-21T06:13:36.241Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"cargo_app_03 → http://localhost:3000/app3","data":{}}
+{"ts":"2026-05-21T06:13:36.242Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"recipe_app_04 → http://localhost:3000/app4","data":{}}
+{"ts":"2026-05-21T06:13:36.243Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"habit_app_05 → http://localhost:3000/app5","data":{}}
+{"ts":"2026-05-21T06:17:32.817Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_01 → shopping_app_01 (port 3001)","data":{}}
+{"ts":"2026-05-21T06:17:32.817Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_03 → cargo_app_03 (port 3003)","data":{}}
+{"ts":"2026-05-21T06:17:32.818Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_04 → recipe_app_04 (port 3004)","data":{}}
+{"ts":"2026-05-21T06:17:32.818Z","level":"INFO","src":"SCHEDULER","event":"JOB_ENQUEUED","message":"job_05 → habit_app_05 (port 3005)","data":{}}
+{"ts":"2026-05-21T06:17:32.818Z","level":"INFO","src":"MASTER","event":"INIT","message":"Queued 4 jobs | Spawning 2 workers","data":{}}
+{"ts":"2026-05-21T06:17:32.826Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-1 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.835Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-2 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.836Z","level":"INFO","src":"DEPLOYER","event":"MANUAL_GENERATE","message":"Triggered generation for apps: 1, 3, 4, 5","data":{}}
+{"ts":"2026-05-21T06:17:32.837Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-102 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:17:32.838Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-102","data":{}}
+{"ts":"2026-05-21T06:17:32.848Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-202 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.849Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-101 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:17:32.849Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-101","data":{}}
+{"ts":"2026-05-21T06:17:32.860Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-201 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.861Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-201 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:17:32.861Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-201 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:17:32.861Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-201","data":{}}
+{"ts":"2026-05-21T06:17:32.884Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-301 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.884Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-1 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:17:32.885Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-1 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:17:32.885Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-1","data":{}}
+{"ts":"2026-05-21T06:17:32.932Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-101 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.932Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-2 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:17:32.933Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-2 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:17:32.933Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-2","data":{}}
+{"ts":"2026-05-21T06:17:32.941Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-102 registered","data":{}}
+{"ts":"2026-05-21T06:17:32.942Z","level":"ERROR","src":"SCHEDULER","event":"WORKER_DEAD","message":"Worker-202 died. Had job: none","data":{}}
+{"ts":"2026-05-21T06:17:32.943Z","level":"ERROR","src":"FAULT","event":"WORKER_CRASH","message":"Worker-202 crashed while processing unknown job","data":{}}
+{"ts":"2026-05-21T06:17:32.943Z","level":"WARN","src":"MASTER","event":"WORKER_REPLACE","message":"Spawning replacement for worker-202","data":{}}
+{"ts":"2026-05-21T06:17:33.054Z","level":"INFO","src":"SCHEDULER","event":"WORKER_REGISTERED","message":"Worker-302 registered","data":{}}
+{"ts":"2026-05-21T06:17:33.352Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-202 is ready","data":{}}
+{"ts":"2026-05-21T06:17:33.353Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_01 started on worker-202 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:17:33.503Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-102 is ready","data":{}}
+{"ts":"2026-05-21T06:17:33.503Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_03 started on worker-102 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:17:33.564Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] STARTING 0% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:33.570Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-1 is ready","data":{}}
+{"ts":"2026-05-21T06:17:33.570Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_04 started on worker-1 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:17:33.612Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-302 is ready","data":{}}
+{"ts":"2026-05-21T06:17:33.612Z","level":"INFO","src":"SCHEDULER","event":"JOB_STARTED","message":"job_05 started on worker-302 (attempt 1)","data":{}}
+{"ts":"2026-05-21T06:17:33.632Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] STARTING 0% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.684Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-2 is ready","data":{}}
+{"ts":"2026-05-21T06:17:33.726Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-201 is ready","data":{}}
+{"ts":"2026-05-21T06:17:33.753Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] STARTING 0% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:33.754Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] STARTING 0% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:33.817Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] CREATING_DIRS 5% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:33.822Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ROOT_FILES 15% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:33.846Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] CREATING_DIRS 5% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.850Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ROOT_FILES 15% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.869Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] THEME 30% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.928Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DATA 40% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.929Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] NAVIGATION 55% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.930Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] SCREENS 65% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.932Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] COMPONENTS 80% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.935Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] APP_COMPONENT 92% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.937Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] ANDROID_SKELETON 97% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.939Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_03] DONE 100% (worker-102)","data":{}}
+{"ts":"2026-05-21T06:17:33.940Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_03 completed in 308ms","data":{}}
+{"ts":"2026-05-21T06:17:33.940Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_03 done in 0.3s → output/app3","data":{}}
+{"ts":"2026-05-21T06:17:33.844Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating cargo_app_03 → output/app3","data":{}}
+{"ts":"2026-05-21T06:17:33.938Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ cargo_app_03 scaffolded in output/app3","data":{}}
+{"ts":"2026-05-21T06:17:33.948Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] CREATING_DIRS 5% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:33.951Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ROOT_FILES 15% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.014Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] THEME 30% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.017Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DATA 40% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.018Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] NAVIGATION 55% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.019Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] SCREENS 65% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.021Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] COMPONENTS 80% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.029Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] APP_COMPONENT 92% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.030Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] ANDROID_SKELETON 97% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.033Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_05] DONE 100% (worker-302)","data":{}}
+{"ts":"2026-05-21T06:17:34.035Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_05 completed in 281ms","data":{}}
+{"ts":"2026-05-21T06:17:34.035Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_05 done in 0.3s → output/app5","data":{}}
+{"ts":"2026-05-21T06:17:33.940Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating habit_app_05 → output/app5","data":{}}
+{"ts":"2026-05-21T06:17:34.027Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ habit_app_05 scaffolded in output/app5","data":{}}
+{"ts":"2026-05-21T06:17:34.048Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] THEME 30% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.050Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DATA 40% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.051Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] NAVIGATION 55% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.052Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] SCREENS 65% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.055Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] COMPONENTS 80% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.064Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] CREATING_DIRS 5% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.067Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ROOT_FILES 15% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.070Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] APP_COMPONENT 92% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.072Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] ANDROID_SKELETON 97% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.073Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_01] DONE 100% (worker-202)","data":{}}
+{"ts":"2026-05-21T06:17:34.078Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_01 completed in 514ms","data":{}}
+{"ts":"2026-05-21T06:17:34.079Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_01 done in 0.5s → output/app1","data":{}}
+{"ts":"2026-05-21T06:17:33.813Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating shopping_app_01 → output/app1","data":{}}
+{"ts":"2026-05-21T06:17:34.072Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ shopping_app_01 scaffolded in output/app1","data":{}}
+{"ts":"2026-05-21T06:17:34.135Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] THEME 30% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.136Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DATA 40% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.137Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] NAVIGATION 55% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.138Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] SCREENS 65% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.139Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] COMPONENTS 80% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.153Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-101 is ready","data":{}}
+{"ts":"2026-05-21T06:17:34.164Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] APP_COMPONENT 92% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.165Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] ANDROID_SKELETON 97% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.167Z","level":"PROGRESS","src":"MASTER","event":"JOB_PROGRESS","message":"[job_04] DONE 100% (worker-1)","data":{}}
+{"ts":"2026-05-21T06:17:34.176Z","level":"INFO","src":"SCHEDULER","event":"JOB_DONE","message":"job_04 completed in 420ms","data":{}}
+{"ts":"2026-05-21T06:17:34.177Z","level":"INFO","src":"MASTER","event":"JOB_COMPLETE","message":"job_04 done in 0.4s → output/app4","data":{}}
+{"ts":"2026-05-21T06:17:34.177Z","level":"INFO","src":"MASTER","event":"ALL_DONE","message":"All 4 jobs completed!","data":{}}
+{"ts":"2026-05-21T06:17:34.177Z","level":"INFO","src":"DEPLOYER","event":"AUTOBUILD","message":"All apps scaffolded. Auto-building app1 and app2...","data":{}}
+{"ts":"2026-05-21T06:17:34.178Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building shopping_app_01 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T06:17:34.056Z","level":"INFO","src":"WORKER","event":"GEN_START","message":"Generating recipe_app_04 → output/app4","data":{}}
+{"ts":"2026-05-21T06:17:34.167Z","level":"INFO","src":"WORKER","event":"GEN_DONE","message":"✅ recipe_app_04 scaffolded in output/app4","data":{}}
+{"ts":"2026-05-21T06:17:34.254Z","level":"INFO","src":"MASTER","event":"WORKER_READY","message":"Worker-301 is ready","data":{}}
+{"ts":"2026-05-21T06:18:04.481Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for shopping_app_01: Command failed: npm install --legacy-peer-deps\nnpm error Invalid Version: \nnpm error A complete log ","data":{}}
+{"ts":"2026-05-21T06:18:27.358Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"shopping_app_01 built in 53.2s","data":{}}
+{"ts":"2026-05-21T06:18:27.359Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"shopping_app_01 → http://localhost:3000/app1","data":{}}
+{"ts":"2026-05-21T06:18:27.360Z","level":"INFO","src":"DEPLOYER","event":"BUILD_START","message":"Auto-building cargo_app_03 (npm install + webpack)...","data":{}}
+{"ts":"2026-05-21T06:18:46.067Z","level":"WARN","src":"DEPLOYER","event":"NPM_WARN","message":"npm install warning for cargo_app_03: Command failed: npm install --legacy-peer-deps\nnpm error Cannot read properties of null (reading 'ma","data":{}}
+{"ts":"2026-05-21T06:19:14.972Z","level":"INFO","src":"DEPLOYER","event":"BUILD_DONE","message":"cargo_app_03 built in 47.6s","data":{}}
+{"ts":"2026-05-21T06:19:14.973Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"cargo_app_03 → http://localhost:3000/app3","data":{}}
+{"ts":"2026-05-21T06:19:14.974Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"recipe_app_04 → http://localhost:3000/app4","data":{}}
+{"ts":"2026-05-21T06:19:14.975Z","level":"INFO","src":"DEPLOYER","event":"APP_MOUNTED","message":"habit_app_05 → http://localhost:3000/app5","data":{}}

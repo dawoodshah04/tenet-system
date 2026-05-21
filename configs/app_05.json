@@ -1,22 +1,22 @@
 {
-  "appId": "quran_app_05",
-  "appName": "Al-Quran — Edition 05",
-  "appDescription": "Holy Quran with Urdu Translation and Tafseer",
+  "appId": "habit_app_05",
+  "appName": "StreakLab",
+  "appDescription": "Ultra-minimal habit tracker with streaks and weekly focus.",
   "version": "1.0.0",
   "appNum": 5,
   "port": 3005,
   "baseUrl": "/app5",
   "outputDir": "app5",
   "theme": {
-    "primaryColor": "#5b541a",
-    "secondaryColor": "#3c4fdd",
-    "accentColor": "#aceb47",
-    "fontFamily": "Amiri",
-    "borderRadius": 14
+    "primaryColor": "#6366f1",
+    "secondaryColor": "#1e1b4b",
+    "accentColor": "#22c55e",
+    "fontFamily": "Inter",
+    "borderRadius": 10
   },
   "branding": {
-    "logoText": "📖 Al-Quran",
-    "tagline": "Read, Reflect, Remember"
+    "logoText": "StreakLab",
+    "tagline": "Small steps, big wins"
   },
   "features": {
     "authentication": false,
@@ -24,5 +24,71 @@
     "offlineMode": true,
     "pushNotifications": false,
     "analytics": false
+  },
+  "themeKind": "habit",
+  "themeTokens": {
+    "THEME_PRIMARY": "#6366f1",
+    "THEME_ACCENT": "#22c55e",
+    "THEME_BG": "#0b0b12",
+    "THEME_CARD": "#12131d",
+    "THEME_HEADING": "#c7d2fe",
+    "THEME_ICON_SET": "habit"
+  },
+  "themeMeta": {
+    "name": "StreakLab",
+    "tagline": "Small steps, big wins",
+    "iconSet": "habit"
+  },
+  "themeData": {
+    "habits": [
+      {
+        "id": "H-01",
+        "name": "Read 20 min",
+        "streak": 12,
+        "goal": 30,
+        "checkedToday": true,
+        "weekly": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "H-02",
+        "name": "Drink water",
+        "streak": 7,
+        "goal": 14,
+        "checkedToday": false,
+        "weekly": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "H-03",
+        "name": "Stretch",
+        "streak": 3,
+        "goal": 7,
+        "checkedToday": true,
+        "weekly": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
   }
 }

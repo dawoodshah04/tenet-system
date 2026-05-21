@@ -5,7 +5,7 @@
   "main": "start.js",
   "scripts": {
     "start": "node start.js",
-    "dev": "node start.js"
+    "dev": "node system/devServer.js"
   },
   "dependencies": {
     "chalk": "4.1.2",

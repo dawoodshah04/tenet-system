@@ -1,8 +1,8 @@
 {
-  "name": "quran-app-03",
+  "name": "cargo-app-03",
   "version": "1.0.0",
   "private": true,
-  "description": "Holy Quran with Urdu Translation and Tafseer",
+  "description": "Real-time logistics board for shipments, routes, and delivery status.",
   "scripts": {
     "android":   "react-native run-android",
     "ios":       "react-native run-ios",

@@ -1,0 +1,30 @@
+{
+  "id": "shopping",
+  "appName": "GreenCart",
+  "appDescription": "Modern shopping catalog with curated essentials and fast checkout.",
+  "branding": {
+    "logoText": "GreenCart",
+    "tagline": "Smart picks, fast checkout"
+  },
+  "theme": {
+    "primaryColor": "#10b981",
+    "secondaryColor": "#064e3b",
+    "accentColor": "#f59e0b",
+    "backgroundColor": "#0b1210",
+    "cardColor": "#111c17",
+    "headingColor": "#d1fae5",
+    "fontFamily": "Inter",
+    "borderRadius": 14
+  },
+  "iconSet": "cart",
+  "data": {
+    "categories": ["Fresh", "Home", "Electronics", "Beauty", "Fitness"],
+    "products": [
+      { "id": "p01", "name": "Organic Olive Oil", "price": 12.5, "rating": 4.6, "tag": "Best Seller" },
+      { "id": "p02", "name": "Ceramic Mug Set", "price": 18.0, "rating": 4.4, "tag": "New" },
+      { "id": "p03", "name": "Wireless Earbuds", "price": 59.0, "rating": 4.8, "tag": "Top Rated" },
+      { "id": "p04", "name": "Vitamin C Serum", "price": 22.0, "rating": 4.5, "tag": "Glow" },
+      { "id": "p05", "name": "Yoga Mat Pro", "price": 35.0, "rating": 4.7, "tag": "Eco" }
+    ]
+  }
+}

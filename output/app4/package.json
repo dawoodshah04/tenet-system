@@ -1,8 +1,8 @@
 {
-  "name": "quran-app-04",
+  "name": "recipe-app-04",
   "version": "1.0.0",
   "private": true,
-  "description": "Holy Quran with Urdu Translation and Tafseer",
+  "description": "Minimal recipe discovery with cozy visuals and quick cook times.",
   "scripts": {
     "android":   "react-native run-android",
     "ios":       "react-native run-ios",

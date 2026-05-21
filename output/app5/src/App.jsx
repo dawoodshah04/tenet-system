@@ -1,26 +1,20 @@
 import React from 'react';
-import { StatusBar, View, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import AppNavigator from './navigation/AppNavigator';
+import { StatusBar, View, StyleSheet } from 'react-native';
+import HomeScreen from './screens/HomeScreen';
 import { COLORS } from './theme/colors';
 
 export default function App() {
   return (
     <SafeAreaProvider>
-      <StatusBar
-        barStyle="light-content"
-        backgroundColor={COLORS.primary}
-      />
+      <StatusBar barStyle="light-content" backgroundColor={COLORS.background} />
       <View style={styles.root}>
-        <AppNavigator />
+        <HomeScreen />
       </View>
     </SafeAreaProvider>
   );
 }
 
 const styles = StyleSheet.create({
-  root: {
-    flex: 1,
-    backgroundColor: COLORS.background,
-  },
+  root: { flex: 1, backgroundColor: COLORS.background },
 });

@@ -1,0 +1,28 @@
+{
+  "id": "cargo",
+  "appName": "CargoPulse",
+  "appDescription": "Real-time logistics board for shipments, routes, and delivery status.",
+  "branding": {
+    "logoText": "CargoPulse",
+    "tagline": "Track every mile"
+  },
+  "theme": {
+    "primaryColor": "#f59e0b",
+    "secondaryColor": "#7c2d12",
+    "accentColor": "#f97316",
+    "backgroundColor": "#0f0c08",
+    "cardColor": "#17120b",
+    "headingColor": "#fde68a",
+    "fontFamily": "Inter",
+    "borderRadius": 12
+  },
+  "iconSet": "cargo",
+  "data": {
+    "shipments": [
+      { "id": "C-701", "origin": "Karachi", "destination": "Lahore", "status": "In Transit", "eta": "5h", "progress": 62 },
+      { "id": "C-728", "origin": "Multan", "destination": "Islamabad", "status": "At Hub", "eta": "1d", "progress": 35 },
+      { "id": "C-741", "origin": "Peshawar", "destination": "Quetta", "status": "Delayed", "eta": "2d", "progress": 18 },
+      { "id": "C-780", "origin": "Faisalabad", "destination": "Rawalpindi", "status": "Delivered", "eta": "0h", "progress": 100 }
+    ]
+  }
+}

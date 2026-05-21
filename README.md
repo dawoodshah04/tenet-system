@@ -80,6 +80,7 @@ graph TD
 
 ## Local usage
 
-- Start the system: `npm run start`
+- Start full pipeline (analyze → generate → deploy): `npm run start`
+- Start dashboard only (no scaffolding): `npm run dev`
 - Dashboard: http://localhost:3000/
 - Apps (after build): http://localhost:3000/app1 and http://localhost:3000/app2

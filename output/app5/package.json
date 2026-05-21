@@ -1,8 +1,8 @@
 {
-  "name": "quran-app-05",
+  "name": "habit-app-05",
   "version": "1.0.0",
   "private": true,
-  "description": "Holy Quran with Urdu Translation and Tafseer",
+  "description": "Ultra-minimal habit tracker with streaks and weekly focus.",
   "scripts": {
     "android":   "react-native run-android",
     "ios":       "react-native run-ios",

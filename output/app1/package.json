@@ -1,8 +1,8 @@
 {
-  "name": "quran-app-01",
+  "name": "shopping-app-01",
   "version": "1.0.0",
   "private": true,
-  "description": "Holy Quran with Urdu Translation and Tafseer",
+  "description": "Modern shopping catalog with curated essentials and fast checkout.",
   "scripts": {
     "android":   "react-native run-android",
     "ios":       "react-native run-ios",
